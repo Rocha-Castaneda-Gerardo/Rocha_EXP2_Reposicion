@@ -1,0 +1,1 @@
+Console.WriteLine("Inicializando Juegoteca...");
